@@ -1,0 +1,412 @@
+is_global = true
+build_property.TargetFramework = net11.0
+build_property.TargetFrameworkIdentifier = .NETCoreApp
+build_property.TargetFrameworkVersion = v11.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EntryPointFilePath = 
+build_property._SupportedPlatformList = Linux,macOS,Windows,browser
+build_property.RootNamespace = BlazorDemos
+build_property.RootNamespace = BlazorDemos
+build_property.ProjectDir = D:\DiagramComponent\Diagram-sdk-demos\blazor\Common\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 11.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\DiagramComponent\Diagram-sdk-demos\blazor\Common
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 11.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Annotations.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEFubm90YXRpb25zLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/AvoidConnectorOverlap.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEF2b2lkQ29ubmVjdG9yT3ZlcmxhcC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/BPMNEditor.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEJQTU5FZGl0b3IucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/CircuitDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXENpcmN1aXREaWFncmFtLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/ComplexHierarchicalTree.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXENvbXBsZXhIaWVyYXJjaGljYWxUcmVlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/ConnectorSample.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXENvbm5lY3RvclNhbXBsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/ConstraintsSample.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXENvbnN0cmFpbnRzU2FtcGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/ContainerSample.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXENvbnRhaW5lclNhbXBsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/DiagramWithTreeView.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXERpYWdyYW1XaXRoVHJlZVZpZXcucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/DistanceSample.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXERpc3RhbmNlU2FtcGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/DrawingToolSample.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXERyYXdpbmdUb29sU2FtcGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Events.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEV2ZW50cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/ExpandAndCollapse.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEV4cGFuZEFuZENvbGxhcHNlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/ExportSample.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEV4cG9ydFNhbXBsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/FishboneDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEZpc2hib25lRGlhZ3JhbS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/FlowChart.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEZsb3dDaGFydC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/FlowchartLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEZsb3djaGFydExheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/FlowExecution.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEZsb3dFeGVjdXRpb24ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/ForceDirectedLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEZvcmNlRGlyZWN0ZWRMYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/FunnelDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEZ1bm5lbERpYWdyYW0ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/HierarchicalTree.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEhpZXJhcmNoaWNhbFRyZWUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/HistoryManager.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEhpc3RvcnlNYW5hZ2VyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/HistoryTimeLine.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEhpc3RvcnlUaW1lTGluZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/IshikawaDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXElzaGlrYXdhRGlhZ3JhbS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/KeyboardInteraction.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXEtleWJvYXJkSW50ZXJhY3Rpb24ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/LocalData.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXExvY2FsRGF0YS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/LogicCircuitDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXExvZ2ljQ2lyY3VpdERpYWdyYW0ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/MatchCorrectAnswer.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXE1hdGNoQ29ycmVjdEFuc3dlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Mindmap.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXE1pbmRtYXAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/NetworkDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXE5ldHdvcmtEaWFncmFtLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/NeuralNetwork.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXE5ldXJhbE5ldHdvcmsucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/NodeContent.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXE5vZGVDb250ZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Nodes.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXE5vZGVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/OrganizationModel.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXE9yZ2FuaXphdGlvbk1vZGVsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Overview.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXE92ZXJ2aWV3LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/PeriodicTable.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFBlcmlvZGljVGFibGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/PERTChart.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFBFUlRDaGFydC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Ports.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFBvcnRzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/PrintSample.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFByaW50U2FtcGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Puzzle.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFB1enpsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/RadialTree.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFJhZGlhbFRyZWUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/RemoteData.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFJlbW90ZURhdGEucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Routing.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFJvdXRpbmcucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Rulers.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFJ1bGVycy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Scrolling.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFNjcm9sbGluZy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Serialization.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFNlcmlhbGl6YXRpb24ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/SerpentineDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFNlcnBlbnRpbmVEaWFncmFtLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Shapes.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFNoYXBlcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/ShippingLabelDesigner.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFNoaXBwaW5nTGFiZWxEZXNpZ25lci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/ShortestPath.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFNob3J0ZXN0UGF0aC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/Snapping.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFNuYXBwaW5nLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/SpiralDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFNwaXJhbERpYWdyYW0ucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/SwimlaneSample.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFN3aW1sYW5lU2FtcGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/SymbolPalette.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFN5bWJvbFBhbGV0dGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/TicketBooking.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFRpY2tldEJvb2tpbmcucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/TooltipSample.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFRvb2x0aXBTYW1wbGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/TournamentResult.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFRvdXJuYW1lbnRSZXN1bHQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/UMLActivityDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFVNTEFjdGl2aXR5RGlhZ3JhbS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/UMLClassShape.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFVNTENsYXNzU2hhcGUucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/UMLSequenceDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFVNTFNlcXVlbmNlRGlhZ3JhbS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/UserHandles.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFVzZXJIYW5kbGVzLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/VennDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFZlbm5EaWFncmFtLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/WorkflowDiagram.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFdvcmtmbG93RGlhZ3JhbS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/ZoomingPanning.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFpvb21pbmdQYW5uaW5nLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Diagram/Diagram/ZOrder.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGlhZ3JhbVxEaWFncmFtXFpPcmRlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/Index.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXgucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Pages/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Common/SpinnerComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXENvbW1vblxTcGlubmVyQ29tcG9uZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/EmptyLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEVtcHR5TGF5b3V0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Error.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEVycm9yLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Header/CultureSwitcher.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEhlYWRlclxDdWx0dXJlU3dpdGNoZXIucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Home/AIDevelopmentShowcase.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEhvbWVcQUlEZXZlbG9wbWVudFNob3djYXNlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Home/HomeFooterComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEhvbWVcSG9tZUZvb3RlckNvbXBvbmVudC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Home/PopularComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEhvbWVcUG9wdWxhckNvbXBvbmVudC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Home/ShowCaseComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEhvbWVcU2hvd0Nhc2VDb21wb25lbnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/RightPane/AINotification.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXFJpZ2h0UGFuZVxBSU5vdGlmaWNhdGlvbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = X0ltcG9ydHMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Accessibility/AccessibilityBadge.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEFjY2Vzc2liaWxpdHlcQWNjZXNzaWJpbGl0eUJhZGdlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-sx3qktqdir
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Header/DropDownComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEhlYWRlclxEcm9wRG93bkNvbXBvbmVudC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-bpb0wdsl1n
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Header/HeaderComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEhlYWRlclxIZWFkZXJDb21wb25lbnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-96nrgy3z3e
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Header/LibraryPlatforms.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEhlYWRlclxMaWJyYXJ5UGxhdGZvcm1zLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-sp7qs1jjci
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Header/Preferences.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEhlYWRlclxQcmVmZXJlbmNlcy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-zqoppyit3v
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Header/ProductHeader.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEhlYWRlclxQcm9kdWN0SGVhZGVyLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-z5y3tytwtd
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Header/SdkSwitcher.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEhlYWRlclxTZGtTd2l0Y2hlci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-k48hs87i6q
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/Home/SearchComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXEhvbWVcU2VhcmNoQ29tcG9uZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-948rnhcfdo
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/LeftPane/LeftPaneComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXExlZnRQYW5lXExlZnRQYW5lQ29tcG9uZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-1a5vc4w14a
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/LeftPane/NavMenuComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXExlZnRQYW5lXE5hdk1lbnVDb21wb25lbnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-kkbajtjb2s
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/LeftPane/SideBarComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXExlZnRQYW5lXFNpZGVCYXJDb21wb25lbnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-21fh0nq4uo
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/LeftPane/TreeComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXExlZnRQYW5lXFRyZWVDb21wb25lbnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-tlj0foj57y
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXE1haW5MYXlvdXQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-uo699yai68
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/RightPane/ActionDescription.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXFJpZ2h0UGFuZVxBY3Rpb25EZXNjcmlwdGlvbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-cmcrdem5rb
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/RightPane/BreadCrumbComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXFJpZ2h0UGFuZVxCcmVhZENydW1iQ29tcG9uZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-4k51m8k96p
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/RightPane/FooterComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXFJpZ2h0UGFuZVxGb290ZXJDb21wb25lbnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-h9dbplqsli
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/RightPane/PropertyPanel.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXFJpZ2h0UGFuZVxQcm9wZXJ0eVBhbmVsLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-q4vwm4abbs
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/RightPane/RightPaneComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXFJpZ2h0UGFuZVxSaWdodFBhbmVDb21wb25lbnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-yc7zgznn3n
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/RightPane/SampleNavigator.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXFJpZ2h0UGFuZVxTYW1wbGVOYXZpZ2F0b3IucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-1ozm3875e1
+
+[D:/DiagramComponent/Diagram-sdk-demos/blazor/Common/Shared/RightPane/SourceCodeComponent.razor]
+build_metadata.AdditionalFiles.TargetPath = U2hhcmVkXFJpZ2h0UGFuZVxTb3VyY2VDb2RlQ29tcG9uZW50LnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-rar2bcxypj
